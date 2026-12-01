@@ -1,9 +1,13 @@
 {
-  "run_at": "2026-11-29T21:08:40+00:00",
+  "run_at": "2026-12-01T03:31:48+00:00",
   "changed": [
     "fred_daily",
+    "fred_monthly",
     "fred_policy",
-    "indeed_postings"
+    "fred_whitecollar",
+    "indeed_postings",
+    "infl_nowcast",
+    "zip_realtor"
   ],
   "failed": {}
 }
