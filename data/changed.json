@@ -1,11 +1,9 @@
 {
-  "run_at": "2026-12-12T06:21:04+00:00",
+  "run_at": "2026-12-13T05:01:32+00:00",
   "changed": [
     "fred_daily",
     "fred_policy",
-    "fred_whitecollar",
-    "indeed_postings",
-    "infl_nowcast"
+    "indeed_postings"
   ],
   "failed": {}
 }
