@@ -7,14 +7,14 @@
     "zhvi_top": "Mon, 16 Nov 2026 16:54:39 GMT"
   },
   "hashes": {
-    "fred_daily": "b8f483b6024d225e99c63fd71a43f78d0b70b19f83b357a6452334648cf5b90d",
+    "fred_daily": "09436fc9257deaa78d5b8d8f91c83d76613265a2ca9b932b02cbcae718917c8e",
     "fred_weekly": "73c6d855ce0682a6566b1187b80dbc9a59d1472f01208b668e27158d69b97f8f",
     "fred_monthly": "a85e317c936b70c89f346f55ecdbe690e760bff909a3bb15611ef04e95c03a06",
     "zip_realtor": "86748d15cf9b1d06763cbecbbdd25be59f9bc260136ff895df5cca692f3eeac0",
     "zillow_zip": "29b01840165062acfb20ceeb0e6826a27f1a1dcd6b39c82ccf5dab45aa1940cc",
-    "fred_policy": "d555566e8cad72faaf760db30a46ba493d9a23c21e4c545c1ae17a44bfa0ddc0",
+    "fred_policy": "1cb4d9836a2160e85a032c4431e069e7573d10a7d4c0c9ca8f49db89c4799b2a",
     "fred_whitecollar": "d62c3ae4de1a4957b9f571fda6071e140632255ebe1bed0bc9e739796f536176",
-    "indeed_postings": "3c3391c372b41c7bbfc59744fdf95e224ab6f4d969cbab49427d80c56ac1fdf8",
-    "infl_nowcast": "720961e3d5527d275d27fc1728050d1e0c370420bbd5fa273221ea586f079b68"
+    "indeed_postings": "3d96f4c38d8d818124a68333c63e12c9a304795215d5ce8fe7a4cc0d90daf485",
+    "infl_nowcast": "0780b6a54aef32ce82102d382f31599359baf32fa8701e13354af427017ecaca"
   }
 }
