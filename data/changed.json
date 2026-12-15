@@ -1,9 +1,8 @@
 {
-  "run_at": "2026-12-15T10:32:09+00:00",
+  "run_at": "2026-12-15T15:46:42+00:00",
   "changed": [
     "fred_daily",
     "fred_policy",
-    "indeed_postings",
     "infl_nowcast"
   ],
   "failed": {}
