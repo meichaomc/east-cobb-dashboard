@@ -1,20 +1,20 @@
 {
   "rdc_modified": "Mon, 07 Dec 2026 19:11:29 GMT",
   "zillow_modified": {
-    "zhvi_sfr": "Mon, 16 Nov 2026 16:54:00 GMT",
-    "zhvi_condo": "Mon, 16 Nov 2026 16:53:34 GMT",
-    "zori": "Mon, 16 Nov 2026 16:55:11 GMT",
-    "zhvi_top": "Mon, 16 Nov 2026 16:54:39 GMT"
+    "zhvi_sfr": "Wed, 16 Dec 2026 02:15:42 GMT",
+    "zhvi_condo": "Wed, 16 Dec 2026 02:15:04 GMT",
+    "zori": "Wed, 16 Dec 2026 02:16:52 GMT",
+    "zhvi_top": "Wed, 16 Dec 2026 02:16:17 GMT"
   },
   "hashes": {
-    "fred_daily": "bd11ddba69c79335748fb751626efd11ff14ddb767fb16339ff7cfb7f8298cce",
-    "fred_weekly": "73c6d855ce0682a6566b1187b80dbc9a59d1472f01208b668e27158d69b97f8f",
+    "fred_daily": "8d11c2e52c6300385111d63dfc84eadf4dceeec2940f0bbee918b25a3f1a56db",
+    "fred_weekly": "9cb1a7ca1b73360d9a434a6035e27c86f54e8cba8ced53258c00c24998826f70",
     "fred_monthly": "a85e317c936b70c89f346f55ecdbe690e760bff909a3bb15611ef04e95c03a06",
     "zip_realtor": "86748d15cf9b1d06763cbecbbdd25be59f9bc260136ff895df5cca692f3eeac0",
-    "zillow_zip": "29b01840165062acfb20ceeb0e6826a27f1a1dcd6b39c82ccf5dab45aa1940cc",
-    "fred_policy": "d127c858294db77b34c40076e954216c06b7b87a617e401e2802092b144df5f4",
-    "fred_whitecollar": "d62c3ae4de1a4957b9f571fda6071e140632255ebe1bed0bc9e739796f536176",
-    "indeed_postings": "3d96f4c38d8d818124a68333c63e12c9a304795215d5ce8fe7a4cc0d90daf485",
+    "zillow_zip": "9b569f344422ff3ddd5069e1ddf13d38f4881442fc3590ad3e0e982bc017988f",
+    "fred_policy": "e45f16b3f9fd0eaa305823a1d2098893e2b3db62b9e418252e7444e7f1edf87f",
+    "fred_whitecollar": "94011863e0b1ac859cac262644b02a1285f644dcc87d6281cdfd45e76591ddc7",
+    "indeed_postings": "532ad48d3c0c4807e02a6f31e8f995f13d35a398d4a53eed48ff9b7d8ace6508",
     "infl_nowcast": "9a706579677e00179e503c2f413abada3d44df42d5c375a09a1a76bfb94464a7"
   }
 }
