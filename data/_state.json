@@ -7,14 +7,14 @@
     "zhvi_top": "Wed, 16 Dec 2026 02:16:17 GMT"
   },
   "hashes": {
-    "fred_daily": "f656207f07acf740354d75d93ae363f853351e2d9d903cc971dac1206c75ea2d",
-    "fred_weekly": "e9fa2442d0aca23d3150755c1f6fd559f82935796ee9fbcff48ac96aedf6e518",
-    "fred_monthly": "936344895b2826696f0b5207b2cd5391dae83fe2c5d9e96f6cd12af416082374",
-    "zip_realtor": "86748d15cf9b1d06763cbecbbdd25be59f9bc260136ff895df5cca692f3eeac0",
+    "fred_daily": "a49737be98bb36877a0a267fa8e74d1fabf4c7f0cc84bc12237bad0bd6fc97da",
+    "fred_weekly": "78310c5f850fcae4bf1b705ab0dae8739566e7c9fab7e233bab6e1730777d7b3",
+    "fred_monthly": "974bd6b5ff69a2a28e0abafd7bed9ca42e0019b68ecb259985982344feafd3fa",
+    "zip_realtor": "0b58e4ce3abe118cbe88b8ee9cc5d02da58276f58b9f34990ab2cff10ef3eec2",
     "zillow_zip": "9b569f344422ff3ddd5069e1ddf13d38f4881442fc3590ad3e0e982bc017988f",
-    "fred_policy": "90d1d6f061d74e9e70e7790b7b2c988ce728408436b8200cb71365ce20700b54",
-    "fred_whitecollar": "02c2f21fd1ccb3846fb383f0c50c879546be566e1f597828d9eb699fc4283942",
-    "indeed_postings": "7cad0ce21eb34a62cd64a678dd2811ebfdad8ee7b99d78e115997dd45bb839b6",
+    "fred_policy": "57c78905dffc41914558c349c77de80ff415091db6faa11bd6af36fa29bfd256",
+    "fred_whitecollar": "5750d9f0038ab22ac16c29ba199caca777f629217ba742ca21f256f34a406df1",
+    "indeed_postings": "c6e690bc66f799b0c747d2baa1f5d54eb51b355fc1ce6a4f64d3158bd792719a",
     "infl_nowcast": "4dd3361bd10621c806e26c3ff084cd65bfddba7d31c758116f42fcee452a2a09"
   }
 }
